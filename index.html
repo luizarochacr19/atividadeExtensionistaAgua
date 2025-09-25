@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Consumo de Água em Materiais Escolares</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>🌍 Consumo de Água em Materiais Escolares</h1>
+
+  <!-- Tabela informativa -->
+  <table>
+    <thead>
+      <tr>
+        <th>Material escolar</th>
+        <th>Consumo de água estimado (L) para produção</th>
+      </tr>
+    </thead>
+    <tbody id="tabela-materiais"></tbody>
+  </table>
+
+  <!-- Programa interativo -->
+  <div id="formulario">
+    <div class="box" id="itens-container"></div>
+    <button class="btn-add" onclick="adicionarItem()">➕ Adicionar outro material</button>
+    <button class="btn-calc" onclick="calcularTotal()">✅ Finalizar cálculo</button>
+  </div>
+
+  <div id="resultado" class="resultado" style="display: none;"></div>
+  <button id="btn-reset" class="btn-reset" style="display: none;" onclick="novoCalculo()">🔄 Novo cálculo</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
